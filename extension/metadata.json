@@ -1,0 +1,8 @@
+{
+  "uuid": "claude-status@jehanzaib084.github.io",
+  "name": "Claude Status",
+  "description": "See your Claude Code sessions in the top bar or taskbar: which chats are working, need you, or are done. Click a chat to jump back to it. Needs the Python backend from the project's install.sh.",
+  "url": "https://github.com/jehanzaib084/claude-status",
+  "shell-version": ["46", "47", "48", "49", "50"],
+  "version": 1
+}

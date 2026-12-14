@@ -1,0 +1,74 @@
+/* Claude Status taskbar button. Solid state colours so it reads on light and dark shell themes. */
+.cs-panel { spacing: 5px; }
+.cs-glyph { color: #d97757; font-weight: bold; font-size: 1.15em; }
+.cs-glyph-off { color: #888888; }
+.cs-glyph-needs_you { color: #f0b400; }
+.cs-glyph-error { color: #ff5c5c; }
+.cs-glyph-big { font-size: 1.5em; padding-right: 4px; }
+
+.cs-pills { spacing: 3px; margin-right: 4px; }
+.cs-pill {
+  font-size: 0.78em; font-weight: bold; color: #ffffff;
+  border-radius: 99px; padding: 0 6px; min-width: 8px; text-align: center;
+}
+.cs-pill-needs_you { background-color: #c88800; }
+.cs-pill-error { background-color: #d42a2a; }
+.cs-pill-working { background-color: #2f7fd8; }
+.cs-pill-done { background-color: #2e9a3e; }
+
+.cs-menu .popup-menu-content { min-width: 540px; }
+.cs-header { padding: 6px 12px 8px 18px; spacing: 8px; }
+.cs-title { font-weight: bold; font-size: 1.05em; }
+.cs-summary { font-size: 0.88em; opacity: 0.9; }
+.cs-scroll { max-height: 560px; }
+
+.cs-tile { padding: 8px 10px 8px 12px; spacing: 11px; border-radius: 10px; margin: 1px 6px; }
+.cs-tile-needs_you { background-color: rgba(240, 180, 0, 0.10); }
+.cs-badge { width: 30px; height: 30px; border-radius: 9px; }
+.cs-badge-icon { icon-size: 16px; color: #ffffff; }
+.cs-badge-needs_you { background-color: #c88800; }
+.cs-badge-error { background-color: #d42a2a; }
+.cs-badge-working { background-color: #2f7fd8; }
+.cs-badge-done { background-color: #2e9a3e; }
+.cs-badge-seen, .cs-badge-idle { background-color: rgba(128, 128, 128, 0.45); }
+
+.cs-name { font-weight: bold; max-width: 390px; }
+.cs-sub { font-size: 0.88em; opacity: 0.85; }
+.cs-sub-needs_you { color: #f0b400; opacity: 1; font-weight: bold; }
+.cs-sub-error { color: #ff5c5c; opacity: 1; }
+.cs-warn { font-size: 0.85em; color: #f0b400; font-weight: bold; }
+.cs-detail { font-size: 0.82em; opacity: 0.8; max-width: 390px; }
+.cs-right { spacing: 1px; min-width: 56px; }
+.cs-time { font-size: 0.88em; opacity: 0.9; }
+.cs-tok { font-size: 0.82em; opacity: 0.85; }
+
+.cs-actions { spacing: 2px; }
+.cs-icon-btn { border-radius: 7px; padding: 5px; }
+.cs-btn-icon { icon-size: 16px; }
+.cs-card .cs-btn-icon { color: #f2f2f2; }
+.cs-icon-slot { width: 26px; height: 26px; }
+.cs-icon-btn:hover { background-color: rgba(128, 128, 128, 0.25); }
+.cs-icon-btn:focus { box-shadow: inset 0 0 0 2px rgba(78, 163, 255, 0.8); }
+.cs-mid { spacing: 1px; }
+
+/* floating card: drawn by the shell, so it has its own surface colours (OSD style, fine on any theme) */
+.cs-card {
+  width: 540px; background-color: rgba(36, 36, 36, 0.97); color: #f2f2f2;
+  border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); padding: 4px 0 6px 0;
+}
+.cs-card-needs_you { border-color: #f0b400; }
+.cs-card-error { border-color: #ff5c5c; }
+.cs-card-header { padding: 6px 8px 6px 14px; spacing: 8px; border-radius: 12px; }
+.cs-card-header:hover { background-color: rgba(255, 255, 255, 0.04); }
+.cs-card .cs-icon-btn { color: #e6e6e6; }
+.cs-card-scroll { max-height: 520px; }
+.cs-card-list { spacing: 4px; padding: 2px 8px 2px 8px; }
+.cs-card-tile { border-radius: 10px; margin: 0; }
+.cs-card-tile:hover { background-color: rgba(255, 255, 255, 0.07); }
+.cs-card-tile:focus { box-shadow: inset 0 0 0 2px rgba(78, 163, 255, 0.8); }
+.cs-card .cs-empty-hint, .cs-card .cs-summary { color: #cfcfcf; }
+
+.cs-empty { padding: 10px 14px; }
+.cs-empty-title { font-weight: bold; }
+.cs-empty-hint { font-size: 0.85em; opacity: 0.7; }
